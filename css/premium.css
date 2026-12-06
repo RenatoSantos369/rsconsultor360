@@ -76,3 +76,17 @@ header.dark.is-scrolled { background: rgba(8,31,59,.86); -webkit-backdrop-filter
 
 /* 10 · Rodapé: assinatura final */
 footer strong { font-family: var(--serif); font-weight: 400; font-size: 22px !important; letter-spacing: 0; }
+
+/* 11 · Testemunhos reais (Google) */
+.reviews { padding-top: 24px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 36px; }
+.rv-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+.rv-stars { display: flex; gap: 4px; color: var(--gold); }
+.rv-stars svg { width: 20px; height: 20px; }
+.rv-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.rv { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 36px 36px 30px; display: flex; flex-direction: column; gap: 20px; position: relative; }
+.rv::before { content: '“'; position: absolute; top: 6px; left: 26px; font-family: var(--serif); font-size: 88px; line-height: 1; color: var(--sand); }
+.rv blockquote { margin: 18px 0 0; font-family: var(--serif); font-size: clamp(22px, 2.1vw, 27px); line-height: 1.3; color: var(--navy); }
+.rv figcaption { margin-top: auto; font-size: 14px; color: var(--ink); }
+.rv figcaption strong { color: var(--navy); font-weight: 600; }
+.rv-link { align-self: center; font-weight: 600; font-size: 15px; color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.rv-link:hover { color: var(--navy); }
