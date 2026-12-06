@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://renatosantos369.github.io/rsconsultor360/sitemap.xml

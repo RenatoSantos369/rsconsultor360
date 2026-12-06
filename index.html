@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Renato Santos · Agente Imobiliário 360 | Comprar, vender ou recomendar</title>
-<meta name="description" content="Consultor imobiliário em Lisboa, Santarém, Ribatejo e Zona Oeste. Escolha o seu caminho: comprar casa, vender casa ou recomendar alguém no Club#500.">
+<title>Renato Santos · Comprar e vender casa em Lisboa, Santarém e Oeste</title>
+<meta name="description" content="Comprar ou vender casa com clareza, do primeiro contacto à escritura. Sessão de Coaching Imobiliário e avaliação gratuitas. Century 21 NextLevel · Lisboa, Santarém e Oeste.">
 <meta name="theme-color" content="#0B2A4E">
 <link rel="canonical" href="https://renatosantos369.github.io/rsconsultor360/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="Renato Santos · Agente Imobiliário 360">
-<meta property="og:title" content="Renato Santos · Agente Imobiliário 360">
-<meta property="og:description" content="Consultor imobiliário em Lisboa, Santarém, Ribatejo e Zona Oeste. Escolha o seu caminho: comprar casa, vender casa ou recomendar alguém no Club#500.">
+<meta property="og:title" content="Renato Santos · Comprar e vender casa em Lisboa, Santarém e Oeste">
+<meta property="og:description" content="Comprar ou vender casa com clareza, do primeiro contacto à escritura. Sessão de Coaching Imobiliário e avaliação gratuitas. Century 21 NextLevel · Lisboa, Santarém e Oeste.">
 <meta property="og:url" content="https://renatosantos369.github.io/rsconsultor360/">
 <meta property="og:image" content="https://renatosantos369.github.io/rsconsultor360/img/og-inicio.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,80 +25,91 @@
 <link rel="stylesheet" href="css/site.css?v=7954ffe0">
 <link rel="stylesheet" href="css/premium.css?v=ea468b63">
 <style>
-.path{background:var(--ivory);color:var(--navy);border-radius:24px;padding:36px 32px;display:flex;flex-direction:column;gap:14px;text-decoration:none;border:2px solid transparent;transition:border-color .15s,transform .15s;position:relative;min-height:300px}
-.path:hover{border-color:var(--sand);color:var(--navy);transform:translateY(-2px)}
-.path h2{font-size:clamp(28px,2.6vw,34px);line-height:1.1}
-.path p{margin:0;color:var(--ink);font-size:16px;line-height:1.55}
-.path .go{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:var(--navy);color:var(--ivory);font-weight:700;font-size:16px}
-.path:hover .go{background:#163E6E}
-.badge{position:absolute;top:20px;right:20px;background:var(--gold);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
-.icon{width:48px;height:48px;border-radius:14px;background:var(--sand2);display:flex;align-items:center;justify-content:center;color:var(--navy)}
+/* Fase F · página de entrada */
+.entrada{padding:40px 0 64px}
+.ent-top{display:flex;align-items:center;gap:22px;margin-bottom:36px}
+.ent-foto{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--ivory);box-shadow:0 0 0 3px rgba(230,212,190,.55);flex:none}
+.ent-id{display:flex;flex-direction:column;gap:8px;min-width:0}
+.ent-id h1{font-size:clamp(40px,5vw,64px);line-height:1;font-weight:600;margin:0}
+.ent-id p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:#E4DACB;max-width:640px}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.path{display:flex;align-items:center;gap:16px;background:var(--ivory);color:var(--navy);border-radius:22px;padding:24px 22px;
+  text-decoration:none;border:2px solid transparent;min-height:112px;transition:border-color .15s,transform .15s,box-shadow .15s}
+.path:hover{border-color:var(--sand);transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(0,0,0,.55);color:var(--navy)}
+.path:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.path-ic{width:52px;height:52px;border-radius:14px;background:var(--sand2);display:flex;align-items:center;justify-content:center;flex:none}
+.path-ic svg{width:26px;height:26px;color:var(--navy)}
+.path-tx{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.path-tx strong{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(24px,2.2vw,28px);line-height:1.08}
+.path-tx span{font-size:15px;line-height:1.4;color:var(--ink)}
+.path-go{width:24px;height:24px;flex:none;color:var(--gold);transition:transform .15s}
+.path:hover .path-go{transform:translateX(3px)}
+.ent-wa{padding-top:8px;padding-bottom:72px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:center;text-align:center}
+.ent-wa p{margin:0;font-size:17px;color:var(--ink)}
+@media (max-width:900px){.paths{grid-template-columns:1fr;gap:12px}.path{min-height:88px;padding:18px}}
+@media (max-width:760px){
+  .entrada{padding:22px 0 36px}
+  .ent-top{gap:14px;margin-bottom:20px;align-items:flex-start}
+  .ent-foto{width:64px;height:64px}
+  .ent-id{gap:4px}.ent-id .eyebrow{font-size:10.5px}
+  .ent-id h1{font-size:34px}
+  .ent-id p{font-size:15.5px;line-height:1.45}
+  .path{min-height:80px;padding:14px 16px;gap:14px;border-radius:18px}
+  .path-ic{width:44px;height:44px}.path-ic svg{width:22px;height:22px}
+  .path-tx strong{font-size:22px}.path-tx span{font-size:14px}
+}
 </style>
 </head>
 <body data-page="inicio">
 <div style="font-family: Inter, system-ui, sans-serif; color: #0B2A4E; background: #F7F3EC">
 <header class="dark">
   <div class="wrap" style="padding-top:20px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-    <a href="./" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit">
+    <a href="./" aria-label="Renato Santos · início" style="display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none">
       <img src="img/rs-logo.png" alt="RS" width="52" height="28" style="display:block;height:28px;width:auto"/>
       <div style="display:flex;flex-direction:column;gap:2px">
         <span style="font-weight:600;letter-spacing:.26em;font-size:13px">RENATO SANTOS</span>
         <span class="hdr-sub" style="font-size:11px;color:var(--sand);letter-spacing:.18em;text-transform:uppercase">Agente Imobiliário 360 · Century 21 NextLevel</span>
       </div>
     </a>
-    <nav class="nav" aria-label="Páginas"><a href="./" aria-current="page">Início</a><a href="club500.html">Club#500</a><a href="comprar.html">Comprar casa</a><a href="vender.html">Vender casa</a></nav>
-    <a class="btn btn-sand hdr-cta" href="https://wa.me/351929026341" target="_blank" rel="noopener" data-track="inicio-whatsapp-topo" style="min-height:44px;font-size:15px;padding:0 22px">Falar no WhatsApp</a>
+    <nav class="nav" aria-label="Páginas"><a href="comprar.html">Comprar</a><a href="vender.html">Vender</a><a href="club500/">Club#500</a></nav>
+    
   </div>
 </header>
 
-<section class="dark hero" style="padding:64px 0 88px">
-  <div class="wrap" style="display:flex;flex-direction:column;gap:48px;position:relative">
-    <div style="display:flex;flex-direction:column;gap:22px;max-width:760px">
-      <span class="eyebrow" style="color:var(--sand)">Lisboa · Santarém · Ribatejo · Zona Oeste</span>
-      <h1 class="serif">Em que fase está hoje?</h1>
-      <div aria-hidden="true" style="width:64px;height:2px;background:var(--sand)"></div>
-      <p style="margin:0;font-size:19px;line-height:1.55;color:#E4DACB;max-width:620px">Escolha o seu caminho. Em qualquer um deles, começo sempre por ouvir: quem é, o que procura e qual o tempo certo, antes de falar em números.</p>
+<section class="dark hero entrada">
+  <div class="wrap">
+    <div class="ent-top">
+      <img class="ent-foto" src="img/renato-santos.webp" alt="Renato Santos" width="96" height="96">
+      <div class="ent-id">
+        <span class="eyebrow" style="color:var(--sand)">Agente Imobiliário 360 · Century 21 NextLevel</span>
+        <h1 class="serif">Renato Santos</h1>
+        <p>Ajudo pessoas e famílias a <em>comprar e vender casa</em> com clareza, em Lisboa, Santarém e Oeste.</p>
+      </div>
     </div>
-    <div style="display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
-      <a class="path" href="comprar.html" data-track="inicio-comprar">
-        <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2 20 3M17 6l3 3M15 8l2 2"/></svg></span>
-        <span class="eyebrow" style="color:var(--brown);font-size:12px">Quero comprar casa</span>
-        <h2 class="serif">Sessão de Coaching Imobiliário</h2>
-        <p>Clareza sobre objetivos, processo de compra e quanto pode investir, numa sessão gratuita.</p>
-        <span class="go">Marcar sessão →</span>
-      </a>
-      <a class="path" href="vender.html" data-track="inicio-vender">
-        <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span>
-        <span class="eyebrow" style="color:var(--brown);font-size:12px">Quero vender a minha casa</span>
-        <h2 class="serif">Quanto vale a sua casa hoje?</h2>
-        <p>Avaliação gratuita e sem compromisso, com estudo de mercado da sua zona.</p>
-        <span class="go">Pedir avaliação →</span>
-      </a>
-      <a class="path" href="club500.html" data-track="inicio-club500">
-        <span class="badge">Novo</span>
-        <span class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
-        <span class="eyebrow" style="color:var(--brown);font-size:12px">Quero recomendar alguém</span>
-        <h2 class="serif">Club#500</h2>
-        <p>500 € em cartão-oferta por cada recomendação que chegue à escritura (negócios a partir de 300.000 €).</p>
-        <span class="go">Fazer uma recomendação →</span>
-      </a>
-    </div>
-    <p style="margin:0;font-size:16px;color:#C9BEAE;text-align:center">Ainda não sabe bem o que precisa? <a href="https://wa.me/351929026341" target="_blank" rel="noopener" data-track="inicio-whatsapp" style="color:var(--sand);font-weight:600">Fale comigo no WhatsApp · 929 026 341</a></p>
+    <nav class="paths" aria-label="Escolha o seu caminho">
+      <a class="path" href="comprar.html"><span class="path-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></span><span class="path-tx"><strong>Quero comprar casa</strong><span>Sessão de Coaching Imobiliário gratuita</span></span><svg class="path-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="path" href="vender.html"><span class="path-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><span class="path-tx"><strong>Quero vender casa</strong><span>Quanto vale a sua casa hoje? Avaliação gratuita</span></span><svg class="path-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="path" href="club500/"><span class="path-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14.3c1.8.8 3 2.6 3 4.7"/></svg></span><span class="path-tx"><strong>Club#500 · Recomendar um amigo</strong><span>Recomende e receba 500 €</span></span><svg class="path-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
   </div>
 </section>
+<div class="trust" aria-label="Garantias"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Century 21 NextLevel · AMI 24022</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg>Acompanhamento até à escritura</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>Apoio no financiamento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Dados protegidos · RGPD</li></ul></div>
+<section class="wrap reviews" aria-labelledby="rv-t"><div class="rv-head"><span class="eyebrow" style="color:var(--brown)">O que dizem os clientes</span><h2 class="serif" id="rv-t" style="font-size:clamp(30px,3.4vw,44px)">Avaliação <em>5,0</em> no Google</h2><div class="rv-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></div></div><div class="rv-grid"><figure class="rv"><blockquote>«…dedicação, disponibilidade e profissionalismo. […] Tornou o processo mais simples e tranquilo.»</blockquote><figcaption><strong>Ana Sofia M.</strong> · avaliação no Google</figcaption></figure><figure class="rv"><blockquote>«É um excelente profissional e recomendo a quem precisar de comprar ou vender casa.»</blockquote><figcaption><strong>Be Pro</strong> · avaliação no Google</figcaption></figure></div><a class="rv-link" href="https://maps.google.com/?cid=13648786865511460777" target="_blank" rel="noopener">Ver todas as avaliações no Google →</a></section>
+<section class="wrap ent-wa"><p>Ainda não sabe bem o que precisa?</p>
+  <a class="btn btn-navy" href="https://wa.me/351929026341?text=Ol%C3%A1%20Renato%2C%20vim%20pelo%20site." target="_blank" rel="noopener">Fale comigo no WhatsApp · 929 026 341</a></section>
 
-<section class="wrap row" style="padding-top:88px;padding-bottom:96px;align-items:center">
-  <div style="flex:1 1 300px;min-width:0;max-width:400px;background:var(--navy);border-radius:28px;padding:40px 0 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden">
-    <img src="img/renato-santos.webp" alt="Renato Santos, consultor imobiliário" width="640" height="768" loading="lazy" style="width:100%;height:auto;display:block"/>
+<section class="wrap row" style="padding-top:88px;padding-bottom:88px;align-items:center">
+  <div style="flex:1 1 340px;min-width:0;max-width:460px;background:var(--navy);border-radius:28px;padding:40px 0 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden">
+    <img src="img/renato-santos.webp" alt="Renato Santos, consultor imobiliário" width="640" height="768" style="width:100%;height:auto;display:block"/>
   </div>
   <div style="flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:18px">
     <span class="eyebrow" style="color:var(--brown)">Quem o acompanha</span>
     <h2 class="serif" style="font-size:clamp(30px,3.4vw,44px);line-height:1.1">Renato Santos</h2>
-    <p style="margin:0;font-size:17px;line-height:1.6;color:#3A3A3A">Consultor imobiliário nos distritos de Lisboa, Santarém e Zona Oeste. Ajudo pessoas e famílias a tomarem decisões imobiliárias com clareza, segurança e propósito, como parceiro de reflexão no momento de comprar, vender ou esperar.</p>
+    <p style="margin:0;font-size:17px;line-height:1.6;color:#3A3A3A">Consultor imobiliário nos distritos de Lisboa, Santarém e Zona Oeste. A minha missão é ajudar pessoas e famílias a tomarem decisões imobiliárias com clareza, segurança e propósito. Começo sempre pela escuta: quem é, em que fase da vida está e o que realmente procura — antes de falar em números.</p>
     <p style="margin:0;font-size:15px;font-weight:600;color:var(--brown);letter-spacing:.04em">Confiança · Segurança · Amor · Excelência · Gratidão</p>
     <a href="https://www.linkedin.com/newsletters/s%C3%A9rie-imobili%C3%A1ria-7523319741864763392/" target="_blank" rel="noopener" style="font-size:15px;font-weight:600;color:var(--navy)">Leia a Série Imobiliária no LinkedIn →</a>
     <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:8px">
-      <img src="img/qr-cartao.png" alt="QR code do cartão digital de Renato Santos" width="132" height="132" loading="lazy" style="display:block"/>
+      <img src="img/qr-cartao.png" alt="QR code do cartão digital de Renato Santos" width="132" height="132" style="display:block"/>
       <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
         <strong style="font-size:17px">Guarde o meu cartão digital</strong>
         <span class="muted" style="font-size:15px">Aponte a câmara do telemóvel ao código para guardar os meus contactos.</span>
@@ -119,6 +130,7 @@
       <a href="https://wa.me/351929026341" style="color:var(--sand)">WhatsApp 929 026 341</a>
       <a href="mailto:renatosantos@century21.pt" style="color:var(--sand)">renatosantos@century21.pt</a>
       <span style="display:inline-flex;gap:14px;align-items:center"><a href="https://www.linkedin.com/in/vrenatosantos/" target="_blank" rel="noopener" aria-label="LinkedIn de Renato Santos" style="color:var(--sand);display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg></a><a href="https://www.instagram.com/renatosantos.growth/" target="_blank" rel="noopener" aria-label="Instagram de Renato Santos" style="color:var(--sand);display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5v.01"></path></svg></a></span>
+      <a href="vender.html" style="color:var(--sand)">Vender casa</a>
       <a href="https://app.yourcard.pt/renatosantos" style="color:var(--sand)">Cartão digital</a>
       <a href="privacidade.html" style="color:var(--sand)">Política de Privacidade</a>
     </div>
