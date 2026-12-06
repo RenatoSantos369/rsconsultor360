@@ -63,13 +63,12 @@
         : !fr ? 'Indica o nome do teu amigo.'
         : !frc ? 'Indica um telemóvel (9 dígitos) ou um e-mail válido do teu amigo.'
         : !sel.intent ? 'Escolhe se o teu amigo quer comprar, vender ou os dois.'
-        : !val('zone') ? 'Indica a zona.'
         : !consent() ? 'Confirma que o teu amigo autorizou a partilha do contacto.' : '';
       if (err) return { err: err };
       var id = ref('C500');
       return { id: id, name: name, lines: [
         'Club#500 · Nova recomendação ' + id, 'De: ' + name + ' (' + tel + ')',
-        'Recomendo: ' + fr + ' (' + frc + ')', 'Quer: ' + sel.intent, 'Zona: ' + val('zone'),
+        'Recomendo: ' + fr + ' (' + frc + ')', 'Quer: ' + sel.intent, 'Zona: ' + dash(val('zone')),
         'Quando: ' + dash(val('when')), 'Autorização do amigo: confirmada', 'Origem: ' + origin
       ], data: { tipo: 'C500', nome: name, telemovel: tel, intencao: sel.intent, zona: val('zone'),
         quando: val('when'), amigoNome: fr, amigoContacto: frc } };
@@ -92,8 +91,7 @@
     },
     vender: function () {
       var name = val('nome'), tel = phone(val('telemovel')), mail = val('email');
-      var err = !val('zona') ? 'Indique a localização do imóvel.'
-        : !name ? 'Indique o seu nome.'
+      var err = !name ? 'Indique o seu nome.'
         : !tel ? 'Indique um telemóvel válido (9 dígitos).'
         : (mail && !email(mail)) ? 'O e-mail não parece válido.'
         : !consent() ? 'Confirme que aceita ser contactado.' : '';
@@ -101,7 +99,7 @@
       var id = ref('VND');
       return { id: id, name: name, lines: [
         'Avaliação de imóvel · Novo pedido ' + id, 'Imóvel: ' + dash(sel.imovel) + ' · ' + dash(val('tipologia')),
-        'Área: ' + dash(val('area')), 'Localização: ' + val('zona'), 'Quando: ' + dash(sel.prazo),
+        'Área: ' + dash(val('area')), 'Localização: ' + dash(val('zona')), 'Quando: ' + dash(sel.prazo),
         'Nome: ' + name, 'Telemóvel: ' + tel, 'E-mail: ' + dash(mail), 'Origem: ' + origin
       ], data: { tipo: 'VND', nome: name, telemovel: tel, email: mail,
         intencao: dash(sel.imovel) + ' · ' + dash(val('tipologia')), zona: val('zona'),
