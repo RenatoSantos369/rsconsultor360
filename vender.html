@@ -2,7 +2,7 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vender casa · Avaliação gratuita | Renato Santos</title>
 <meta name="description" content="Quanto vale a sua casa hoje? Avaliação gratuita e sem compromisso, com estudo de mercado da sua zona. Lisboa, Santarém e Setúbal.">
 <meta name="theme-color" content="#0B2A4E">
@@ -22,22 +22,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=7954ffe0">
+<link rel="stylesheet" href="css/site.css?v=2704b530">
 <link rel="stylesheet" href="css/premium.css?v=ea468b63">
+<link rel="stylesheet" href="css/nav-rs.css?v=67f24501">
 </head>
-<body data-page="vender">
+<body data-page="vender" class="has-rs-contact">
 <div style="font-family: Inter, system-ui, sans-serif; color: #0B2A4E; background: #F7F3EC">
-<header class="dark">
-  <div class="wrap" style="padding-top:20px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-    <a href="./" aria-label="Renato Santos · início" style="display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none">
-      <img src="img/rs-logo.png" alt="RS" width="52" height="28" style="display:block;height:28px;width:auto"/>
-      <div style="display:flex;flex-direction:column;gap:2px">
-        <span style="font-weight:600;letter-spacing:.26em;font-size:13px">RENATO SANTOS</span>
-        <span class="hdr-sub" style="font-size:11px;color:var(--sand);letter-spacing:.18em;text-transform:uppercase">Agente Imobiliário 360 · Century 21 NextLevel</span>
-      </div>
-    </a>
-    <nav class="nav" aria-label="Páginas"><a href="comprar.html">Comprar</a><a href="vender.html" aria-current="page">Vender</a><a href="club500/">Club#500</a></nav>
-    <a class="btn btn-sand hdr-cta" href="#avaliar" target="_self" style="min-height:44px;font-size:15px;padding:0 22px">Pedir avaliação gratuita</a>
+<header class="dark rs-header">
+  <div class="rs-wrap rs-top">
+    <a class="rs-brand" href="./" aria-label="Renato Santos · início"><img src="img/rs-logo.png" alt="" width="52" height="28"><span class="rs-brand-tx"><span class="rs-name">RENATO SANTOS</span><span class="rs-sub">Agente Imobiliário 360 · Century 21 NextLevel</span></span></a>
+    <nav class="rs-nav" aria-label="Páginas"><a href="comprar.html">Comprar</a><a href="vender.html" aria-current="page">Vender</a><a href="club500/">Club#500</a></nav>
+    <a class="rs-shortcut" href="#avaliar">Pedir avaliação gratuita</a>
   </div>
 </header>
 
@@ -98,7 +93,7 @@
 
 <section class="wrap row" style="padding-top:88px;padding-bottom:88px;align-items:center">
   <div style="flex:1 1 340px;min-width:0;max-width:460px;background:var(--navy);border-radius:28px;padding:40px 0 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden">
-    <img src="img/renato-santos.webp" alt="Renato Santos, consultor imobiliário" width="640" height="768" style="width:100%;height:auto;display:block"/>
+    <img src="img/renato-santos.webp" loading="lazy" decoding="async" alt="Renato Santos, consultor imobiliário" width="640" height="768" style="width:100%;height:auto;display:block"/>
   </div>
   <div style="flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:18px">
     <span class="eyebrow" style="color:var(--brown)">Quem o acompanha</span>
@@ -107,7 +102,7 @@
     <p style="margin:0;font-size:15px;font-weight:600;color:var(--brown);letter-spacing:.04em">Confiança · Segurança · Amor · Excelência · Gratidão</p>
     <a href="https://www.linkedin.com/newsletters/s%C3%A9rie-imobili%C3%A1ria-7523319741864763392/" target="_blank" rel="noopener" style="font-size:15px;font-weight:600;color:var(--navy)">Leia a Série Imobiliária no LinkedIn →</a>
     <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:8px">
-      <img src="img/qr-digicard.png" alt="QR code do cartão digital de Renato Santos" width="132" height="132" style="display:block"/>
+      <img src="img/qr-digicard.png" loading="lazy" decoding="async" alt="QR code do cartão digital de Renato Santos" width="132" height="132" style="display:block"/>
       <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
         <strong style="font-size:17px">Guarde o meu cartão digital</strong>
         <span class="muted" style="font-size:15px">Aponte a câmara do telemóvel ao código para guardar os meus contactos.</span>
@@ -130,48 +125,27 @@
 
     <div style="flex:999 1 560px;min-width:0;background:var(--ivory);color:var(--navy);border-radius:24px;padding:clamp(24px,4vw,44px)">
       <div id="ok" role="status" style="display:none;flex-direction:column;gap:14px;padding:12px 0">
-        <h3 class="serif" style="font-size:30px">Obrigado, <span id="okName"></span>!</h3>
-        <p class="muted">O seu pedido de avaliação ficou registado (<strong id="okId"></strong>). Confirme o envio no WhatsApp que se abriu — ou toque no botão abaixo. Ligo-lhe em breve.</p>
-        <a id="okWa" class="btn btn-navy" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        <h3 class="serif" id="okTitle" tabindex="-1" style="font-size:30px">Falta um passo</h3>
+        <p class="muted">Envie a mensagem que abriu no WhatsApp.</p>
+        <a id="okWa" class="btn btn-navy" href="https://wa.me/351929026341" target="_blank" rel="noopener">Abrir o WhatsApp de novo</a>
       </div>
 
       <form id="form" novalidate style="display:flex;flex-direction:column;gap:22px">
-        <div style="display:flex;flex-direction:column;gap:8px">
-          <span style="font-size:14px;font-weight:600" id="lblTipo">Tipo de imóvel</span>
-          <div role="group" aria-labelledby="lblTipo" style="display:flex;flex-wrap:wrap;gap:10px">
-            <button type="button" class="pill" data-group="imovel" data-val="Apartamento" aria-pressed="false">Apartamento</button>
-            <button type="button" class="pill" data-group="imovel" data-val="Moradia" aria-pressed="false">Moradia</button>
-            <button type="button" class="pill" data-group="imovel" data-val="Terreno" aria-pressed="false">Terreno</button>
-            <button type="button" class="pill" data-group="imovel" data-val="Outro" aria-pressed="false">Outro</button>
-          </div>
-        </div>
+        <p class="muted" style="font-size:14px">Todos os campos são obrigatórios.</p>
         <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-          <label class="f">Tipologia<select name="tipologia"><option value="">Escolha…</option><option>T0 / T1</option><option>T2</option><option>T3</option><option>T4 ou mais</option><option>Não se aplica</option></select></label>
-          <label class="f">Área aproximada (opcional)<input type="text" name="area" inputmode="numeric" placeholder="Ex.: 95 m²"/></label>
+          <label class="f">Nome<input type="text" name="nome" autocomplete="name" placeholder="Nome e apelido" required/></label>
+          <label class="f">Telemóvel<input type="tel" name="telemovel" autocomplete="tel" inputmode="tel" placeholder="9XX XXX XXX" required/></label>
         </div>
-        <label class="f">Localização (freguesia e concelho, opcional)<input type="text" name="zona" placeholder="Ex.: Alverca do Ribatejo, Vila Franca de Xira"/></label>
-        <div style="display:flex;flex-direction:column;gap:8px">
-          <span style="font-size:14px;font-weight:600" id="lblPrazo">Quando pensa vender?</span>
-          <div role="group" aria-labelledby="lblPrazo" style="display:flex;flex-wrap:wrap;gap:10px">
-            <button type="button" class="pill" data-group="prazo" data-val="Já" aria-pressed="false">Já</button>
-            <button type="button" class="pill" data-group="prazo" data-val="3 a 6 meses" aria-pressed="false">3 a 6 meses</button>
-            <button type="button" class="pill" data-group="prazo" data-val="Só quero saber o valor" aria-pressed="false">Só quero saber o valor</button>
-          </div>
-        </div>
-        <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-          <label class="f">Nome<input type="text" name="nome" autocomplete="name" placeholder="Nome e apelido"/></label>
-          <label class="f">Telemóvel<input type="tel" name="telemovel" autocomplete="tel" inputmode="tel" placeholder="9XX XXX XXX"/></label>
-        </div>
-        <label class="f">E-mail (opcional)<input type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@exemplo.pt"/></label>
+        <label class="f">E-mail<input type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@exemplo.pt" required/></label>
         <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"/></label></div>
         <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:#3A3A3A;cursor:pointer">
-          <input type="checkbox" name="consent" style="width:22px;height:22px;margin:0;flex:none;accent-color:var(--navy)"/>
+          <input type="checkbox" name="consent" required style="width:22px;height:22px;margin:0;flex:none;accent-color:var(--navy)"/>
           <span>Aceito ser contactado por Renato Santos sobre a avaliação do meu imóvel. Li a <a href="privacidade.html">Política de Privacidade</a>.</span>
         </label>
-        
+
         <p class="err" id="err" role="alert" hidden></p>
         <p class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Os seus dados ficam protegidos e só são usados para este pedido.</p>
-        <button class="btn btn-navy" id="send" type="submit">Pedir avaliação gratuita</button>
+        <button class="btn btn-navy" id="send" type="submit">Enviar por WhatsApp</button>
       </form>
     </div>
   </div>
@@ -179,25 +153,19 @@
 
 <section class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:28px"><div style="display:flex;flex-direction:column;gap:10px"><span class="eyebrow" style="color:var(--brown)">Também posso ajudar</span><h2 class="serif" style="font-size:clamp(26px,2.8vw,36px);line-height:1.15">Outras formas de trabalharmos juntos</h2></div><div class="grid"><a class="card xlink" href="club500/"><span class="eyebrow" style="color:var(--brown);font-size:12px">Club#500</span><h3 style="font-size:22px">Recomende e receba 500 €</h3><p>Conhece alguém a pensar comprar ou vender casa? Apresente-mo e eu acompanho até à escritura.</p><span class="xgo">Conhecer o Club#500 →</span></a><a class="card xlink" href="comprar.html"><span class="eyebrow" style="color:var(--brown);font-size:12px">Comprar casa</span><h3 style="font-size:22px">Sessão de Coaching Imobiliário</h3><p>Objetivos, processo de compra e qualificação financeira numa sessão gratuita.</p><span class="xgo">Marcar sessão →</span></a></div></section>
 
-<footer style="background:var(--navy2);color:#C9BEAE;padding:40px 0">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;font-size:14px;line-height:1.6">
-    <div style="display:flex;flex-direction:column;gap:4px">
-      <strong style="color:var(--ivory);font-size:15px">Renato Santos · Agente Imobiliário 360</strong>
-      <span>Century 21 NextLevel · AMI 24022 · Lisboa · Santarém · Setúbal</span>
-      <span style="font-size:13px;color:#A99E8E">Cada agência e consultor imobiliário são jurídica e financeiramente independentes.</span>
+<footer class="rs-footer">
+  <div class="rs-wrap">
+    <div class="rs-footer-grid">
+      <div class="rs-id"><a class="rs-brand" href="./" aria-label="Renato Santos · início"><img src="img/rs-logo.png" alt="" width="52" height="28" loading="lazy" decoding="async"><strong>Renato Santos</strong></a><p>Imobiliário &amp; Finanças</p><p>Lisboa · Santarém · Setúbal</p></div>
+      <nav aria-label="Páginas no rodapé"><h2>Páginas</h2><ul><li><a href="./">Início</a></li><li><a href="comprar.html">Comprar</a></li><li><a href="vender.html" aria-current="page">Vender</a></li><li><a href="club500/">Club#500</a></li><li><a href="privacidade.html">Política de Privacidade</a></li></ul></nav>
+      <div><h2>Contactos</h2><ul><li><a href="tel:+351929026341">929 026 341</a></li><li><a href="https://wa.me/351929026341">WhatsApp</a></li><li><a href="mailto:renatosantos@century21.pt">renatosantos@century21.pt</a></li><li><a href="https://www.instagram.com/renatosantosgrowth/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.linkedin.com/in/renatosantosgrowth/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.linkedin.com/newsletters/s%C3%A9rie-imobili%C3%A1ria-7523319741864763392/" target="_blank" rel="noopener">Série Imobiliária</a></li><li><a href="https://digicard.pt/renato-santos/" target="_blank" rel="noopener">Cartão digital</a></li></ul></div>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:20px">
-      <a href="https://wa.me/351929026341" style="color:var(--sand)">WhatsApp 929 026 341</a>
-      <a href="mailto:renatosantos@century21.pt" style="color:var(--sand)">renatosantos@century21.pt</a>
-      <span style="display:inline-flex;gap:14px;align-items:center"><a href="https://www.linkedin.com/in/vrenatosantos/" target="_blank" rel="noopener" aria-label="LinkedIn de Renato Santos" style="color:var(--sand);display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg></a><a href="https://www.instagram.com/renatosantosgrowth/" target="_blank" rel="noopener" aria-label="Instagram de Renato Santos" style="color:var(--sand);display:inline-flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5v.01"></path></svg></a></span>
-      <a href="comprar.html" style="color:var(--sand)">Comprar casa</a>
-      <a href="https://digicard.pt/renato-santos/" style="color:var(--sand)">Cartão digital</a>
-      <a href="privacidade.html" style="color:var(--sand)">Política de Privacidade</a>
-    </div>
+    <p class="rs-legal">Century 21 NextLevel · AMI 24022<span>Cada agência e consultor imobiliário são jurídica e financeiramente independentes.</span></p>
   </div>
 </footer>
 </div>
-<script src="js/forms.js?v=ffd9ce74" defer></script>
+<script src="js/forms.js?v=9212dcf6" defer></script>
 <script src="js/premium.js?v=412eef25" defer></script>
+<aside class="rs-contact" aria-label="Contacto direto"><a class="rs-contact__link" href="https://wa.me/351929026341">WhatsApp · 929 026 341</a></aside>
 </body>
 </html>

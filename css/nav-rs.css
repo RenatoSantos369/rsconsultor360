@@ -1,0 +1,90 @@
+/* nav-rs.css · componentes comuns do site RS: cabeçalho, rodapé e contacto fixo (WhatsApp)
+   Ergon, 10/12/2026 · proposta do Techné de 09/12, com as correções do briefing do Kairós de 10/12.
+   Ficheiro próprio e independente de site.css/premium.css: a 2.ª fase (fotografias e camada visual)
+   não deve precisar de mexer aqui. Todos os seletores começam por .rs- */
+
+:root {
+  --rs-navy: #0B2A4E; --rs-navy2: #081F3B; --rs-sand: #E6D4BE; --rs-ivory: #F7F3EC; --rs-line: #58718D;
+  --rs-contact-gap: calc(72px + env(safe-area-inset-bottom, 0px));
+}
+html { scroll-padding-bottom: var(--rs-contact-gap); }
+body.has-rs-contact { padding-bottom: var(--rs-contact-gap); background: var(--rs-navy2); }
+.rs-wrap { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; }
+
+/* ---------- marca (cabeçalho e rodapé) ---------- */
+.rs-brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; min-width: 44px;
+  color: var(--rs-ivory); text-decoration: none; }
+.rs-brand img { display: block; height: 28px; width: auto; }
+.rs-brand-tx { display: flex; flex-direction: column; gap: 2px; }
+.rs-name { font-family: Inter, system-ui, sans-serif; font-weight: 600; letter-spacing: .26em; font-size: 13px; color: var(--rs-ivory); }
+.rs-sub { font-size: 11px; color: var(--rs-sand); letter-spacing: .18em; text-transform: uppercase; }
+
+/* ---------- cabeçalho ---------- */
+.rs-header { background: var(--rs-navy); color: var(--rs-ivory); font-family: Inter, system-ui, sans-serif;
+  border-bottom: 1px solid rgba(88,113,141,.6); }
+.rs-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+  padding-top: 16px; padding-bottom: 16px; }
+.rs-nav { display: flex; align-items: center; gap: 4px; }
+.rs-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px;
+  padding: 0 14px; color: #E4DACB; text-decoration: none; font-weight: 600; font-size: 15px; }
+.rs-nav a:hover { color: #fff; }
+.rs-nav a[aria-current="page"] { color: #fff; box-shadow: inset 0 -2px 0 var(--rs-sand); }
+/* atalho do serviço: secundário face à ação principal do conteúdo (mesmo destino) */
+.rs-shortcut { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 6px;
+  border: 1px solid var(--rs-line); background: transparent; color: var(--rs-sand);
+  font-weight: 600; font-size: 15px; text-decoration: none; }
+.rs-shortcut:hover { border-color: var(--rs-sand); color: #fff; }
+@media (min-width: 761px) {
+  .rs-header { position: sticky; top: 0; z-index: 50; }
+  html { scroll-padding-top: 96px; }
+}
+@media (max-width: 760px) {
+  /* sem botão «Menu»: as 3 ligações ficam sempre visíveis, numa linha por baixo da marca */
+  .rs-sub, .rs-shortcut { display: none !important; }
+  .rs-nav { order: 3; width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+    border-top: 1px solid rgba(88,113,141,.6); padding-top: 4px; }
+  .rs-nav a { padding: 0 4px; font-size: 15px; }
+}
+
+/* ---------- rodapé ---------- */
+.rs-footer { background: var(--rs-navy2); color: #C9BEAE; font-family: Inter, system-ui, sans-serif;
+  font-size: 15px; line-height: 1.5; padding: 48px 0 28px; }
+.rs-footer-grid { display: grid; gap: 28px 40px; grid-template-columns: 1.1fr 1fr 1.3fr; }
+.rs-footer p { margin: 0; }
+.rs-footer .rs-id p { color: #C9BEAE; }
+.rs-footer .rs-brand { margin-bottom: 8px; }
+.rs-footer .rs-brand strong { font-family: Inter, system-ui, sans-serif !important; font-size: 13px !important;
+  font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--rs-ivory); }
+.rs-footer h2 { margin: 0 0 4px; font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 600;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--rs-sand); }
+.rs-footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+.rs-footer li a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px;
+  color: var(--rs-ivory); text-decoration: none; }
+.rs-footer li a:hover { color: var(--rs-sand); text-decoration: underline; }
+.rs-footer li a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--rs-sand); text-underline-offset: 4px; }
+.rs-legal { margin-top: 28px !important; padding-top: 20px; border-top: 1px solid rgba(88,113,141,.6);
+  font-size: 14px; color: #C9BEAE; }
+.rs-legal span { display: block; font-size: 13px; color: #A99E8E; }
+@media (max-width: 760px) { .rs-footer-grid { grid-template-columns: 1fr; } }
+
+/* ---------- contacto fixo ---------- */
+.rs-contact { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; justify-content: flex-end;
+  padding: 12px 24px calc(12px + env(safe-area-inset-bottom, 0px)); pointer-events: none; }
+.rs-contact__link { pointer-events: auto; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; min-width: 44px; padding: 0 22px; border: 1px solid var(--rs-navy); border-radius: 6px;
+  background: var(--rs-sand); color: var(--rs-navy); font-family: Inter, system-ui, sans-serif;
+  font-weight: 600; font-size: 16px; text-decoration: none; box-shadow: 0 10px 28px -14px rgba(8,31,59,.7); }
+.rs-contact__link:hover { background: #F1E5D4; color: var(--rs-navy); }
+@media (max-width: 760px) {
+  .rs-contact { padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: var(--rs-navy); border-top: 1px solid var(--rs-line); }
+  .rs-contact__link { width: 100%; }
+  /* com o teclado aberto (campo em foco) a faixa sai, para não tapar o campo nem o botão de envio */
+  body:has(input:focus, select:focus, textarea:focus) .rs-contact { display: none; }
+}
+
+/* ---------- foco visível nos componentes comuns ---------- */
+.rs-header :focus-visible, .rs-footer :focus-visible, .rs-contact__link:focus-visible {
+  outline: 2px solid var(--rs-sand); outline-offset: 3px; box-shadow: 0 0 0 2px var(--rs-navy);
+}
+@media print { .rs-contact { display: none; } body.has-rs-contact { padding-bottom: 0; } }
